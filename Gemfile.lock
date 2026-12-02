@@ -1,7 +1,7 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    addressable (2.9.2)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     amazing_print (3.0.0)
     base64 (0.3.0)
@@ -10,6 +10,7 @@ GEM
     ethon (0.19.2)
       ffi (>= 1.15.0)
       logger
+    ffi (1.17.4)
     ffi (1.17.4-arm64-darwin)
     ffi (1.17.4-x86_64-linux-gnu)
     http-cookie (1.1.6)
@@ -32,15 +33,19 @@ GEM
       logger
       mime-types-data (~> 3.2025, >= 3.2025.0507)
     mime-types-data (3.2026.1103)
+    mini_portile2 (2.8.9)
     net-http-digest_auth (1.4.1)
     net-http-persistent (4.0.8)
       connection_pool (>= 2.2.4, < 4)
     nkf (0.3.0)
+    nokogiri (1.19.7)
+      mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
     nokogiri (1.19.7-arm64-darwin)
       racc (~> 1.4)
     nokogiri (1.19.7-x86_64-linux-gnu)
       racc (~> 1.4)
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     racc (1.8.1)
     ruby-link-checker (0.5.1)
     rubyntlm (0.6.8)
